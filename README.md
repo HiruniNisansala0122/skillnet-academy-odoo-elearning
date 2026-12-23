@@ -110,6 +110,13 @@ LinkedIn: [Hiruni Nisansala](https://www.linkedin.com/in/hiruni-nisansala-93240a
 **Development and configuration completed for the current project version.**
 
 Further improvements and enhancements may be added in future updates.
+## Website Screenshots
+
+### Home Page
+![SkillNet Academy Home](Screenshots/SkillNet-Home.png)
+
+### Courses Page
+![SkillNet Academy Courses](Screenshots/SkillNet-Courses.png)
 
 ---
 
